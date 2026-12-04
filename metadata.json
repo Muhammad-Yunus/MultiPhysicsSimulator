@@ -1,0 +1,6 @@
+{
+  "name": "AetherSim 3D — Multiphysics CFD & RF Platform",
+  "description": "Production-grade 3D CFD thermal/airflow and electromagnetic/RF simulation platform with WebGL2 CAD visualization, LBM/FVM/FDTD solvers, programmable scripting, and AI engineering copilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
